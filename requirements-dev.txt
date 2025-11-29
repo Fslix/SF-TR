@@ -1,0 +1,20 @@
+# Just for saving numpy data to matlab for plotting
+scipy==1.7.3
+# For profiling code
+line_profiler==3.4.0
+
+pre-commit
+# Make sure that the versions specified here match the pre-commit settings!
+# Code formatting
+black==21.12b0
+flake8==4.0.1
+# Language interpreter
+pylint==2.12.2
+# Upgrade syntax to never python versions
+pyupgrade==2.31.0
+# Sorts imports
+isort==5.10.1
+# # Static type checker - maybe we want to do that later on
+# mypy==0.931
+# Unit tests - maybe we want to do that later on
+# pytest==6.2.5

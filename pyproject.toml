@@ -1,0 +1,10 @@
+# Some configurations for black
+[tool.black]
+line-length = 99
+target-version = ['py36']
+
+# Some configurations for isort
+[tool.isort]
+skip_gitignore = true
+line_length = 99
+profile = "black"

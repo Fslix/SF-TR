@@ -1,0 +1,5 @@
+# Make sure to install those as additional_dependencies in the
+# pre-commit hooks for pylint & mypy
+numpy==1.22.1
+matplotlib==3.5.1
+pillow==9.0.0
